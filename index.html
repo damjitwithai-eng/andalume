@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Andalume: privacidade</title>
+<meta name="description" content="Política de privacidade do app Andalume nos cinco idiomas.">
+<link rel="stylesheet" href="estilo.css">
+<script>
+  (function () {
+    var langs = navigator.languages || [navigator.language || 'pt'];
+    var map = { pt: 'pt', en: 'en', es: 'es', fr: 'fr', it: 'it' };
+    for (var i = 0; i < langs.length; i++) {
+      var code = String(langs[i]).slice(0, 2).toLowerCase();
+      if (map[code]) { location.replace(map[code] + '/'); return; }
+    }
+  })();
+</script>
+</head>
+<body>
+<main>
+<header>
+  <h1>Andalume</h1>
+  <p class="data">Política de privacidade · Privacy policy</p>
+</header>
+<ul>
+  <li><a href="pt/" lang="pt-BR">Política de privacidade (Português)</a></li>
+  <li><a href="en/" lang="en">Privacy policy (English)</a></li>
+  <li><a href="es/" lang="es">Política de privacidad (Español)</a></li>
+  <li><a href="fr/" lang="fr">Politique de confidentialité (Français)</a></li>
+  <li><a href="it/" lang="it">Informativa sulla privacy (Italiano)</a></li>
+</ul>
+</main>
+</body>
+</html>
