@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Política de privacidade da Andalume</title>
+<meta name="description" content="Política de privacidade do app Andalume, pedômetro para Android.">
+<link rel="stylesheet" href="../estilo.css">
+</head>
+<body>
+<main>
+<header>
+  <h1>Política de privacidade da Andalume</h1>
+  <p class="data">Em vigor desde 28 de novembro de 2026.</p>
+  <ul class="idiomas" aria-label="Idiomas">
+    <li><a href="../pt/" aria-current="page" lang="pt-BR">Português</a></li>
+    <li><a href="../en/" lang="en">English</a></li>
+    <li><a href="../es/" lang="es">Español</a></li>
+    <li><a href="../fr/" lang="fr">Français</a></li>
+    <li><a href="../it/" lang="it">Italiano</a></li>
+  </ul>
+</header>
+
+<p>Esta política explica quais dados o app Andalume, pedômetro para Android (pacote <code>app.passoclaro.android</code>), usa, para quê, por quanto tempo e como você pode apagá-los.</p>
+
+<div class="caixa">
+  <p><strong>Responsável:</strong> Andalume.<br>
+  <strong>Contato sobre privacidade:</strong> damj.itwithai@gmail.com</p>
+</div>
+
+<h2>Resumo</h2>
+<ul>
+  <li>Quase tudo fica só no seu celular: as leituras do contador de passos, as medidas, o nome, a foto, os treinos e as notificações.</li>
+  <li>Depois que você permite a contagem, o total de passos do dia, a meta, as estimativas de distância e calorias e os dados da água seguem para o Firebase, ligados a um identificador anônimo desta instalação, sem nome nem conta.</li>
+  <li>Não há anúncios. Os dados não são vendidos nem usados para publicidade.</li>
+  <li>Você apaga tudo em Ajustes, em "Apagar dados locais", o que também pede a remoção dos totais enviados.</li>
+</ul>
+
+<h2>Dados que ficam só no aparelho</h2>
+<p>Ficam num banco de dados privado do app e não são enviados:</p>
+<ul>
+  <li>as leituras do contador de passos, com o instante de cada uma e o identificador e o instante do último reinício do aparelho;</li>
+  <li>altura, peso, passada, o sistema de medidas e a faixa de idade (até 19, 20 a 59 ou 60 ou mais), usada para ler o IMC e sugerir o seu caminho no app. O IMC é calculado na hora, a partir da altura e do peso, e não é gravado;</li>
+  <li>o nome pelo qual você quer ser chamado e, se você escolher, a foto do perfil, tirada da galeria pelo seletor do sistema;</li>
+  <li>os treinos concluídos (plano, instante do fim e tempo praticado);</li>
+  <li>as respostas do questionário do Treino Personalizado (idade, experiência, objetivos, lugar, equipamento, dias, minutos, preferências, limitações, dor no momento, nota livre e meta), o plano montado e a data em que ele começou;</li>
+  <li>as notificações do sino, a meta, o idioma, o tema, os ajustes de avisos e de água e os ajustes do Andalume Plus.</li>
+</ul>
+<p>O backup automático do Android está desligado para o banco do app.</p>
+
+<h2>Dados que saem do aparelho</h2>
+<p>O app usa o Firebase, serviço do Google, como provedor que processa os dados em nome do desenvolvedor.</p>
+<div class="tabela">
+<table>
+  <thead><tr><th>Dado</th><th>Quando</th><th>Para quê</th></tr></thead>
+  <tbody>
+    <tr><td>Total de passos do dia, meta, distância e calorias estimadas (quando há passada ou peso), intervalo da água, copos do dia e referência do dia, com a data e o horário da atualização</td><td>Depois que você permite a contagem, a cada mudança do dia</td><td>Guardar o total do dia e enviar os avisos de meta, marcos e água</td></tr>
+    <tr><td>Identificador anônimo da instalação (Firebase Authentication, entrada anônima)</td><td>Na primeira vez em que o app envia os totais do dia (depois de você permitir a contagem), as etapas do primeiro uso (se "Ajudar a melhorar a Andalume" estiver ligado) ou uma sugestão</td><td>Separar os totais desta instalação dos de outras, sem nome nem conta. Também liga as etapas do primeiro uso, se forem enviadas. A sugestão não leva este identificador</td></tr>
+    <tr><td>Token de avisos do Firebase Cloud Messaging, o ID de instalação do Firebase e as categorias de aviso ligadas (tópicos gerais)</td><td>Quando o app abre (identificador de instalação e token) e quando você liga uma categoria (tópicos)</td><td>Entregar notificações; os tópicos não levam passos nem dados pessoais</td></tr>
+    <tr><td>Etapas do primeiro uso (o nome de cada etapa, como "primeira medalha", e o dia), só com "Ajudar a melhorar a Andalume" ligado em Privacidade, desligado por padrão</td><td>Uma vez por etapa</td><td>Saber onde a entrada no app pode melhorar; desligar apaga o que foi enviado</td></tr>
+    <tr><td>Texto de uma sugestão e o instante do envio</td><td>Só quando você escreve e toca em "Enviar"</td><td>Melhorar o app; não leva nome, passos nem o identificador da instalação</td></tr>
+  </tbody>
+</table>
+</div>
+<p>Altura, peso, passada, faixa de idade, nome, foto, treinos e as respostas do questionário nunca saem do aparelho. A comunicação com o Firebase é criptografada (HTTPS/TLS).</p>
+
+<h2>Permissões</h2>
+<ul>
+  <li><strong>Atividade física:</strong> ler o contador de passos do aparelho. Não dá acesso à localização.</li>
+  <li><strong>Notificações:</strong> mostrar os avisos e a notificação fixa dos passos de hoje. Recusar não para a contagem.</li>
+  <li><strong>Serviço em primeiro plano de saúde:</strong> manter o contador ligado com o app fechado, com uma notificação fixa. Na tela bloqueada, o número fica escondido.</li>
+  <li><strong>Serviço em primeiro plano de transferência de dados:</strong> terminar de baixar e extrair o pacote de vídeos dos exercícios do Andalume Plus se você sair do app durante o download. Ele só roda nesse momento, mostra a notificação do sistema e não lê passos nem os seus dados.</li>
+  <li><strong>Inicialização:</strong> voltar a contar depois de reiniciar o aparelho.</li>
+  <li><strong>Internet:</strong> enviar os dados descritos acima e receber os avisos.</li>
+</ul>
+<p>O app não pede localização, câmera, contatos, microfone nem acesso ao armazenamento.</p>
+
+<h2>Compartilhamento</h2>
+<p>Os dados não são vendidos nem compartilhados com terceiros para publicidade. O Google processa os dados enviados ao Firebase como provedor do serviço; veja a <a href="https://firebase.google.com/support/privacy">página de privacidade do Firebase</a>. Os dados também podem ser revelados se uma lei ou ordem judicial exigir.</p>
+
+<h2>Por quanto tempo</h2>
+<ul>
+  <li>Os dados do aparelho ficam até você apagá-los ou desinstalar o app.</li>
+  <li>Os totais enviados ficam até você tocar em "Apagar dados locais", que pede a remoção deles. Se o celular estiver sem rede nesse momento, a remoção remota pode não acontecer; tente de novo com rede.</li>
+  <li>Desinstalar o app apaga a cópia local, mas não os totais enviados. Como eles ficam ligados só a um identificador anônimo, ninguém consegue ligá-los a você depois; antes de desinstalar, use "Apagar dados locais".</li>
+  <li>As sugestões ficam enquanto forem úteis para melhorar o app. Por não levarem identificador, não é possível achar uma sugestão de uma pessoa específica.</li>
+</ul>
+
+<h2>Seus direitos</h2>
+<p>Você pode ver, corrigir e apagar os seus dados no próprio app (Perfil, Ajustes e "Apagar dados locais"). Para dúvidas ou pedidos sobre privacidade, inclusive os previstos na Lei Geral de Proteção de Dados (LGPD) e no Regulamento Geral sobre a Proteção de Dados (RGPD), escreva para damj.itwithai@gmail.com.</p>
+
+<h2>Segurança</h2>
+<p>O banco fica no diretório privado do app. Ao apagar leituras ou medidas, o app usa a remoção segura do SQLite e zera os arquivos temporários antes de removê-los. Isso reduz a exposição, mas nenhum sistema é livre de falhas.</p>
+
+<h2>Andalume Plus</h2>
+<p>Na fase de testes, o Andalume Plus é liberado sem cobrança, e nenhum dado de pagamento é pedido. Quando a cobrança pelo Google Play entrar, esta política será atualizada antes.</p>
+
+<h2>Idade</h2>
+<p>O app é feito para pessoas com 16 anos ou mais e não é direcionado a crianças.</p>
+
+<h2>Saúde</h2>
+<p>A Andalume não é um dispositivo médico e não diagnostica, trata, cura nem previne doenças. Distância e calorias são estimativas. Procure um profissional de saúde para orientação médica.</p>
+
+<h2>Créditos</h2>
+<p>As vozes do personal dos treinos ao ar livre foram geradas com o <a href="https://huggingface.co/hexgrad/Kokoro-82M">Kokoro-82M</a> (Apache 2.0). A voz masculina em francês foi gerada com o <a href="https://github.com/rhasspy/piper">Piper</a>, a partir do conjunto <a href="https://www.openslr.org/94/">Multilingual LibriSpeech (MLS)</a>, de Pratap e outros (OpenSLR 94), sob a licença <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. As frases foram sintetizadas a partir dele; ninguém do conjunto gravou estas frases nem endossa o app.</p>
+
+<h2>Mudanças</h2>
+<p>Quando esta política mudar, a data no topo muda junto, e mudanças importantes aparecem no app.</p>
+</main>
+</body>
+</html>
