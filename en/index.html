@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Andalume privacy policy</title>
+<meta name="description" content="Privacy policy of the Andalume app, a step counter for Android.">
+<link rel="stylesheet" href="../estilo.css">
+</head>
+<body>
+<main>
+<header>
+  <h1>Andalume privacy policy</h1>
+  <p class="data">Effective November 28, 2026.</p>
+  <ul class="idiomas" aria-label="Languages">
+    <li><a href="../pt/" lang="pt-BR">Português</a></li>
+    <li><a href="../en/" aria-current="page" lang="en">English</a></li>
+    <li><a href="../es/" lang="es">Español</a></li>
+    <li><a href="../fr/" lang="fr">Français</a></li>
+    <li><a href="../it/" lang="it">Italiano</a></li>
+  </ul>
+</header>
+
+<p>This policy explains what data the Andalume app, a step counter for Android (package <code>app.passoclaro.android</code>), uses, why, for how long, and how you can delete it.</p>
+
+<div class="caixa">
+  <p><strong>Controller:</strong> Andalume.<br>
+  <strong>Privacy contact:</strong> damj.itwithai@gmail.com</p>
+</div>
+
+<h2>Summary</h2>
+<ul>
+  <li>Almost everything stays on your phone only: step counter readings, measurements, name, photo, workouts and notifications.</li>
+  <li>After you allow counting, the day's step total, your goal, the distance and calorie estimates and the water data are sent to Firebase, linked to an anonymous identifier for this installation, with no name or account.</li>
+  <li>There are no ads. Data is not sold or used for advertising.</li>
+  <li>You can erase everything in Settings, under "Clear local data", which also requests removal of the totals that were sent.</li>
+</ul>
+
+<h2>Data that stays on the device</h2>
+<p>It is kept in the app's private database and is not sent:</p>
+<ul>
+  <li>step counter readings, with the time of each one and the identifier and time of the device's last restart;</li>
+  <li>height, weight, stride, measurement system and age range (under 20, 20 to 59, or 60 or over), used to read your BMI and suggest your path in the app. BMI is calculated on the spot from your height and weight and is not saved;</li>
+  <li>the name you want to be called and, if you choose, a profile photo picked from your gallery with the system picker;</li>
+  <li>completed workouts (plan, end time and time practiced);</li>
+  <li>your Custom Workout questionnaire answers (age, experience, goals, place, equipment, days, minutes, preferences, limitations, current pain, free note and target), the plan built from them and the date it started;</li>
+  <li>bell notifications, goal, language, theme, notice and water settings, and Andalume Plus settings.</li>
+</ul>
+<p>Android automatic backup is turned off for the app's database.</p>
+
+<h2>Data that leaves the device</h2>
+<p>The app uses Firebase, a Google service, as a provider that processes data on the developer's behalf.</p>
+<div class="tabela">
+<table>
+  <thead><tr><th>Data</th><th>When</th><th>Why</th></tr></thead>
+  <tbody>
+    <tr><td>The day's step total, goal, estimated distance and calories (when stride or weight are set), water interval, glasses of the day and daily target, with the date and time of the update</td><td>After you allow counting, whenever the day changes</td><td>Keep the day's total and send goal, milestone and water notices</td></tr>
+    <tr><td>Anonymous installation identifier (Firebase Authentication, anonymous sign-in)</td><td>The first time the app sends the day's totals (after you allow counting), the first-use steps (if "Help improve Andalume" is turned on) or a suggestion</td><td>Keep this installation's totals apart from others, with no name or account. It also links the first-use steps, if they are sent. The suggestion does not carry this identifier</td></tr>
+    <tr><td>Firebase Cloud Messaging token, the Firebase installation ID and the notice categories you turned on (general topics)</td><td>When the app opens (installation identifier and token) and when you turn on a category (topics)</td><td>Deliver notifications; topics carry no steps or personal data</td></tr>
+    <tr><td>First-use steps (the name of each step, such as "first medal", and the day), only with "Help improve Andalume" turned on in Privacy, off by default</td><td>Once per step</td><td>Learn where getting started in the app can improve; turning it off deletes what was sent</td></tr>
+    <tr><td>The text of a suggestion and the time it was sent</td><td>Only when you write one and tap "Send"</td><td>Improve the app; it carries no name, steps or installation identifier</td></tr>
+  </tbody>
+</table>
+</div>
+<p>Height, weight, stride, age range, name, photo, workouts and questionnaire answers never leave the device. Communication with Firebase is encrypted (HTTPS/TLS).</p>
+
+<h2>Permissions</h2>
+<ul>
+  <li><strong>Physical activity:</strong> read the device's step counter. It gives no access to location.</li>
+  <li><strong>Notifications:</strong> show notices and the ongoing notification of today's steps. Declining does not stop counting.</li>
+  <li><strong>Health foreground service:</strong> keep the counter on while the app is closed, with an ongoing notification. On the lock screen, the number is hidden.</li>
+  <li><strong>Data transfer foreground service:</strong> finish downloading and extracting the Andalume Plus exercise video pack if you leave the app during the download. It only runs at that moment, shows the system notification and does not read steps or your data.</li>
+  <li><strong>Start at boot:</strong> resume counting after the device restarts.</li>
+  <li><strong>Internet:</strong> send the data described above and receive notices.</li>
+</ul>
+<p>The app does not ask for location, camera, contacts, microphone or storage access.</p>
+
+<h2>Sharing</h2>
+<p>Data is not sold or shared with third parties for advertising. Google processes the data sent to Firebase as the service provider; see the <a href="https://firebase.google.com/support/privacy">Firebase privacy page</a>. Data may also be disclosed if a law or court order requires it.</p>
+
+<h2>How long</h2>
+<ul>
+  <li>Data on the device stays until you erase it or uninstall the app.</li>
+  <li>Totals that were sent stay until you tap "Clear local data", which requests their removal. If the phone is offline at that moment, remote removal may not happen; try again online.</li>
+  <li>Uninstalling the app deletes the local copy but not the totals that were sent. Because they are linked only to an anonymous identifier, nobody can link them to you afterwards; before uninstalling, use "Clear local data".</li>
+  <li>Suggestions are kept while they are useful for improving the app. Because they carry no identifier, a specific person's suggestion cannot be found.</li>
+</ul>
+
+<h2>Your rights</h2>
+<p>You can see, correct and erase your data in the app itself (Profile, Settings and "Clear local data"). For questions or privacy requests, including those under Brazil's LGPD and the EU General Data Protection Regulation (GDPR), write to damj.itwithai@gmail.com.</p>
+
+<h2>Security</h2>
+<p>The database lives in the app's private directory. When readings or measurements are erased, the app uses SQLite secure delete and zeroes temporary files before removing them. This reduces exposure, but no system is free of flaws.</p>
+
+<h2>Andalume Plus</h2>
+<p>During the testing phase, Andalume Plus is unlocked at no charge, and no payment details are requested. Before billing through Google Play starts, this policy will be updated.</p>
+
+<h2>Age</h2>
+<p>The app is made for people aged 16 or older and is not directed to children.</p>
+
+<h2>Health</h2>
+<p>Andalume is not a medical device and does not diagnose, treat, cure or prevent any condition. Distance and calories are estimates. Consult a health professional for medical advice.</p>
+
+<h2>Credits</h2>
+<p>The coach voices in the outdoor workouts were generated with <a href="https://huggingface.co/hexgrad/Kokoro-82M">Kokoro-82M</a> (Apache 2.0). The male French voice was generated with <a href="https://github.com/rhasspy/piper">Piper</a>, from the <a href="https://www.openslr.org/94/">Multilingual LibriSpeech (MLS)</a> dataset by Pratap et al. (OpenSLR 94), under the <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> license. The phrases were synthesized from it; no one in the dataset recorded these phrases or endorses the app.</p>
+
+<h2>Changes</h2>
+<p>When this policy changes, the date at the top changes too, and important changes are shown in the app.</p>
+</main>
+</body>
+</html>
