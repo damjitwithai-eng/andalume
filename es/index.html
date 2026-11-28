@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Política de privacidad de Andalume</title>
+<meta name="description" content="Política de privacidad de la app Andalume, podómetro para Android.">
+<link rel="stylesheet" href="../estilo.css">
+</head>
+<body>
+<main>
+<header>
+  <h1>Política de privacidad de Andalume</h1>
+  <p class="data">Vigente desde el 28 de noviembre de 2026.</p>
+  <ul class="idiomas" aria-label="Idiomas">
+    <li><a href="../pt/" lang="pt-BR">Português</a></li>
+    <li><a href="../en/" lang="en">English</a></li>
+    <li><a href="../es/" aria-current="page" lang="es">Español</a></li>
+    <li><a href="../fr/" lang="fr">Français</a></li>
+    <li><a href="../it/" lang="it">Italiano</a></li>
+  </ul>
+</header>
+
+<p>Esta política explica qué datos usa la app Andalume, podómetro para Android (paquete <code>app.passoclaro.android</code>), para qué, durante cuánto tiempo y cómo puedes borrarlos.</p>
+
+<div class="caixa">
+  <p><strong>Responsable:</strong> Andalume.<br>
+  <strong>Contacto de privacidad:</strong> damj.itwithai@gmail.com</p>
+</div>
+
+<h2>Resumen</h2>
+<ul>
+  <li>Casi todo se queda solo en tu móvil: las lecturas del contador de pasos, las medidas, el nombre, la foto, los entrenamientos y las notificaciones.</li>
+  <li>Después de que permites el conteo, el total de pasos del día, la meta, las estimaciones de distancia y calorías y los datos del agua se envían a Firebase, ligados a un identificador anónimo de esta instalación, sin nombre ni cuenta.</li>
+  <li>No hay anuncios. Los datos no se venden ni se usan para publicidad.</li>
+  <li>Puedes borrarlo todo en Ajustes, en "Borrar datos locales", que también pide eliminar los totales enviados.</li>
+</ul>
+
+<h2>Datos que se quedan en el dispositivo</h2>
+<p>Se guardan en una base de datos privada de la app y no se envían:</p>
+<ul>
+  <li>las lecturas del contador de pasos, con el instante de cada una y el identificador y el instante del último reinicio del dispositivo;</li>
+  <li>altura, peso, zancada, sistema de medidas y franja de edad (hasta 19, 20 a 59 o 60 o más), que sirve para leer el IMC y sugerir tu camino en la app. El IMC se calcula al momento con la altura y el peso, y no se guarda;</li>
+  <li>el nombre con el que quieres que te llamen y, si lo eliges, la foto de perfil, tomada de la galería con el selector del sistema;</li>
+  <li>los entrenamientos completados (plan, instante del final y tiempo practicado);</li>
+  <li>las respuestas del cuestionario del Entrenamiento personalizado (edad, experiencia, objetivos, lugar, equipamiento, días, minutos, preferencias, limitaciones, dolor en el momento, nota libre y meta), el plan creado y la fecha en que empezó;</li>
+  <li>las notificaciones de la campana, la meta, el idioma, el tema, los ajustes de avisos y de agua y los ajustes de Andalume Plus.</li>
+</ul>
+<p>La copia de seguridad automática de Android está desactivada para la base de datos de la app.</p>
+
+<h2>Datos que salen del dispositivo</h2>
+<p>La app usa Firebase, un servicio de Google, como proveedor que procesa los datos en nombre del desarrollador.</p>
+<div class="tabela">
+<table>
+  <thead><tr><th>Dato</th><th>Cuándo</th><th>Para qué</th></tr></thead>
+  <tbody>
+    <tr><td>Total de pasos del día, meta, distancia y calorías estimadas (cuando hay zancada o peso), intervalo del agua, vasos del día y referencia del día, con la fecha y la hora de la actualización</td><td>Después de que permites el conteo, cada vez que cambia el día</td><td>Guardar el total del día y enviar los avisos de meta, hitos y agua</td></tr>
+    <tr><td>Identificador anónimo de la instalación (Firebase Authentication, acceso anónimo)</td><td>La primera vez que la app envía los totales del día (después de que permites el conteo), las etapas del primer uso (si "Ayudar a mejorar Andalume" está activado) o una sugerencia</td><td>Separar los totales de esta instalación de los de otras, sin nombre ni cuenta. También liga las etapas del primer uso, si se envían. La sugerencia no lleva este identificador</td></tr>
+    <tr><td>Token de avisos de Firebase Cloud Messaging, el ID de instalación de Firebase y las categorías de aviso activadas (temas generales)</td><td>Cuando la app se abre (identificador de instalación y token) y cuando activas una categoría (temas)</td><td>Entregar notificaciones; los temas no llevan pasos ni datos personales</td></tr>
+    <tr><td>Etapas del primer uso (el nombre de cada etapa, como "primera medalla", y el día), solo con "Ayudar a mejorar Andalume" activado en Privacidad, desactivado por defecto</td><td>Una vez por etapa</td><td>Saber dónde puede mejorar el comienzo en la app; desactivarlo borra lo enviado</td></tr>
+    <tr><td>Texto de una sugerencia y el instante del envío</td><td>Solo cuando escribes una y tocas "Enviar"</td><td>Mejorar la app; no lleva nombre, pasos ni el identificador de la instalación</td></tr>
+  </tbody>
+</table>
+</div>
+<p>Altura, peso, zancada, franja de edad, nombre, foto, entrenamientos y las respuestas del cuestionario nunca salen del dispositivo. La comunicación con Firebase está cifrada (HTTPS/TLS).</p>
+
+<h2>Permisos</h2>
+<ul>
+  <li><strong>Actividad física:</strong> leer el contador de pasos del dispositivo. No da acceso a la ubicación.</li>
+  <li><strong>Notificaciones:</strong> mostrar los avisos y la notificación fija de los pasos de hoy. Rechazarlas no detiene el conteo.</li>
+  <li><strong>Servicio de salud en primer plano:</strong> mantener el contador encendido con la app cerrada, con una notificación fija. En la pantalla bloqueada, el número queda oculto.</li>
+  <li><strong>Servicio de transferencia de datos en primer plano:</strong> terminar de descargar y extraer el paquete de vídeos de los ejercicios de Andalume Plus si sales de la app durante la descarga. Solo se ejecuta en ese momento, muestra la notificación del sistema y no lee pasos ni tus datos.</li>
+  <li><strong>Inicio:</strong> volver a contar después de reiniciar el dispositivo.</li>
+  <li><strong>Internet:</strong> enviar los datos descritos arriba y recibir los avisos.</li>
+</ul>
+<p>La app no pide ubicación, cámara, contactos, micrófono ni acceso al almacenamiento.</p>
+
+<h2>Compartición</h2>
+<p>Los datos no se venden ni se comparten con terceros para publicidad. Google procesa los datos enviados a Firebase como proveedor del servicio; consulta la <a href="https://firebase.google.com/support/privacy">página de privacidad de Firebase</a>. Los datos también pueden revelarse si una ley u orden judicial lo exige.</p>
+
+<h2>Durante cuánto tiempo</h2>
+<ul>
+  <li>Los datos del dispositivo se quedan hasta que los borras o desinstalas la app.</li>
+  <li>Los totales enviados se quedan hasta que tocas "Borrar datos locales", que pide eliminarlos. Si el móvil no tiene red en ese momento, la eliminación remota puede no ocurrir; inténtalo de nuevo con red.</li>
+  <li>Desinstalar la app borra la copia local, pero no los totales enviados. Como solo están ligados a un identificador anónimo, nadie puede vincularlos contigo después; antes de desinstalar, usa "Borrar datos locales".</li>
+  <li>Las sugerencias se guardan mientras sean útiles para mejorar la app. Como no llevan identificador, no es posible encontrar la sugerencia de una persona concreta.</li>
+</ul>
+
+<h2>Tus derechos</h2>
+<p>Puedes ver, corregir y borrar tus datos en la propia app (Perfil, Ajustes y "Borrar datos locales"). Para dudas o solicitudes de privacidad, incluidas las previstas en la LGPD de Brasil y en el Reglamento General de Protección de Datos (RGPD), escribe a damj.itwithai@gmail.com.</p>
+
+<h2>Seguridad</h2>
+<p>La base de datos está en el directorio privado de la app. Al borrar lecturas o medidas, la app usa el borrado seguro de SQLite y pone a cero los archivos temporales antes de eliminarlos. Esto reduce la exposición, pero ningún sistema está libre de fallos.</p>
+
+<h2>Andalume Plus</h2>
+<p>En la fase de pruebas, Andalume Plus se desbloquea sin cobro y no se pide ningún dato de pago. Antes de que empiece el cobro por Google Play, esta política se actualizará.</p>
+
+<h2>Edad</h2>
+<p>La app está hecha para personas de 16 años o más y no está dirigida a niños.</p>
+
+<h2>Salud</h2>
+<p>Andalume no es un dispositivo médico y no diagnostica, trata, cura ni previene enfermedades. La distancia y las calorías son estimaciones. Consulta a un profesional de la salud para recibir orientación médica.</p>
+
+<h2>Créditos</h2>
+<p>Las voces del entrenador de los entrenamientos al aire libre se generaron con <a href="https://huggingface.co/hexgrad/Kokoro-82M">Kokoro-82M</a> (Apache 2.0). La voz masculina en francés se generó con <a href="https://github.com/rhasspy/piper">Piper</a>, a partir del conjunto <a href="https://www.openslr.org/94/">Multilingual LibriSpeech (MLS)</a>, de Pratap y otros (OpenSLR 94), bajo la licencia <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Las frases se sintetizaron a partir de él; nadie del conjunto grabó estas frases ni respalda la app.</p>
+
+<h2>Cambios</h2>
+<p>Cuando esta política cambie, la fecha de arriba cambiará también, y los cambios importantes aparecerán en la app.</p>
+</main>
+</body>
+</html>
