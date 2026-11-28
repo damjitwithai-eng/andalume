@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Politique de confidentialité d’Andalume</title>
+<meta name="description" content="Politique de confidentialité de l’appli Andalume, podomètre pour Android.">
+<link rel="stylesheet" href="../estilo.css">
+</head>
+<body>
+<main>
+<header>
+  <h1>Politique de confidentialité d’Andalume</h1>
+  <p class="data">En vigueur depuis le 28 novembre 2026.</p>
+  <ul class="idiomas" aria-label="Langues">
+    <li><a href="../pt/" lang="pt-BR">Português</a></li>
+    <li><a href="../en/" lang="en">English</a></li>
+    <li><a href="../es/" lang="es">Español</a></li>
+    <li><a href="../fr/" aria-current="page" lang="fr">Français</a></li>
+    <li><a href="../it/" lang="it">Italiano</a></li>
+  </ul>
+</header>
+
+<p>Cette politique explique quelles données l’appli Andalume, podomètre pour Android (paquet <code>app.passoclaro.android</code>), utilise, pourquoi, combien de temps et comment vous pouvez les effacer.</p>
+
+<div class="caixa">
+  <p><strong>Responsable :</strong> Andalume.<br>
+  <strong>Contact confidentialité :</strong> damj.itwithai@gmail.com</p>
+</div>
+
+<h2>En bref</h2>
+<ul>
+  <li>Presque tout reste uniquement sur votre téléphone : les relevés du compteur de pas, les mesures, le nom, la photo, les séances et les notifications.</li>
+  <li>Une fois le comptage autorisé, le total de pas du jour, l’objectif, les estimations de distance et de calories et les données d’eau sont envoyés à Firebase, liés à un identifiant anonyme de cette installation, sans nom ni compte.</li>
+  <li>Il n’y a pas de publicité. Les données ne sont ni vendues ni utilisées à des fins publicitaires.</li>
+  <li>Vous pouvez tout effacer dans Réglages, avec « Effacer les données locales », qui demande aussi la suppression des totaux envoyés.</li>
+</ul>
+
+<h2>Données qui restent sur l’appareil</h2>
+<p>Elles sont conservées dans une base de données privée de l’appli et ne sont pas envoyées :</p>
+<ul>
+  <li>les relevés du compteur de pas, avec l’heure de chacun et l’identifiant et l’heure du dernier redémarrage de l’appareil ;</li>
+  <li>taille, poids, foulée, système de mesure et tranche d’âge (moins de 20 ans, 20 à 59 ans ou 60 ans et plus), qui sert à lire l’IMC et à proposer votre parcours dans l’app. L’IMC est calculé sur le moment à partir de la taille et du poids, et n’est pas enregistré ;</li>
+  <li>le nom par lequel vous voulez être appelé et, si vous le choisissez, la photo de profil, prise dans la galerie avec le sélecteur du système ;</li>
+  <li>les séances terminées (programme, heure de fin et temps pratiqué) ;</li>
+  <li>les réponses au questionnaire de l’Entraînement personnalisé (âge, expérience, objectifs, lieu, matériel, jours, minutes, préférences, limitations, douleur actuelle, note libre et objectif), le programme construit et la date de son début ;</li>
+  <li>les notifications de la cloche, l’objectif, la langue, le thème, les réglages des alertes et de l’eau et les réglages d’Andalume Plus.</li>
+</ul>
+<p>La sauvegarde automatique d’Android est désactivée pour la base de données de l’appli.</p>
+
+<h2>Données qui quittent l’appareil</h2>
+<p>L’appli utilise Firebase, un service de Google, comme prestataire qui traite les données pour le compte du développeur.</p>
+<div class="tabela">
+<table>
+  <thead><tr><th>Donnée</th><th>Quand</th><th>Pourquoi</th></tr></thead>
+  <tbody>
+    <tr><td>Total de pas du jour, objectif, distance et calories estimées (quand la foulée ou le poids existent), intervalle de l’eau, verres du jour et repère du jour, avec la date et l’heure de la mise à jour</td><td>Après l’autorisation du comptage, à chaque changement du jour</td><td>Garder le total du jour et envoyer les alertes d’objectif, de paliers et d’eau</td></tr>
+    <tr><td>Identifiant anonyme de l’installation (Firebase Authentication, connexion anonyme)</td><td>La première fois que l’appli envoie les totaux du jour (après l’autorisation du comptage), les étapes de la première utilisation (si « Aider à améliorer Andalume » est activé) ou une suggestion</td><td>Séparer les totaux de cette installation de ceux des autres, sans nom ni compte. Il relie aussi les étapes de la première utilisation, si elles sont envoyées. La suggestion ne contient pas cet identifiant</td></tr>
+    <tr><td>Jeton d’alertes de Firebase Cloud Messaging, l’ID d’installation de Firebase et les catégories d’alertes activées (thèmes généraux)</td><td>À l’ouverture de l’appli (identifiant d’installation et jeton) et quand vous activez une catégorie (thèmes)</td><td>Délivrer les notifications ; les thèmes ne contiennent ni pas ni données personnelles</td></tr>
+    <tr><td>Étapes de la première utilisation (le nom de chaque étape, comme « première médaille », et le jour), seulement avec « Aider à améliorer Andalume » activé dans Confidentialité, désactivé par défaut</td><td>Une fois par étape</td><td>Savoir où les débuts dans l’appli peuvent s’améliorer ; le désactiver supprime ce qui a été envoyé</td></tr>
+    <tr><td>Texte d’une suggestion et l’heure de l’envoi</td><td>Seulement quand vous en écrivez une et touchez « Envoyer »</td><td>Améliorer l’appli ; elle ne contient ni nom, ni pas, ni identifiant d’installation</td></tr>
+  </tbody>
+</table>
+</div>
+<p>La taille, le poids, la foulée, la tranche d’âge, le nom, la photo, les séances et les réponses au questionnaire ne quittent jamais l’appareil. La communication avec Firebase est chiffrée (HTTPS/TLS).</p>
+
+<h2>Autorisations</h2>
+<ul>
+  <li><strong>Activité physique :</strong> lire le compteur de pas de l’appareil. Elle ne donne pas accès à la position.</li>
+  <li><strong>Notifications :</strong> afficher les alertes et la notification permanente des pas du jour. Refuser n’arrête pas le comptage.</li>
+  <li><strong>Service de santé au premier plan :</strong> garder le compteur actif appli fermée, avec une notification permanente. Sur l’écran verrouillé, le nombre est masqué.</li>
+  <li><strong>Service de transfert de données au premier plan :</strong> terminer de télécharger et d’extraire le paquet de vidéos des exercices d’Andalume Plus si vous quittez l’appli pendant le téléchargement. Il ne s’exécute qu’à ce moment-là, affiche la notification du système et ne lit ni les pas ni vos données.</li>
+  <li><strong>Démarrage :</strong> reprendre le comptage après un redémarrage de l’appareil.</li>
+  <li><strong>Internet :</strong> envoyer les données décrites ci-dessus et recevoir les alertes.</li>
+</ul>
+<p>L’appli ne demande ni la position, ni l’appareil photo, ni les contacts, ni le micro, ni l’accès au stockage.</p>
+
+<h2>Partage</h2>
+<p>Les données ne sont ni vendues ni partagées avec des tiers à des fins publicitaires. Google traite les données envoyées à Firebase en tant que prestataire ; voir la <a href="https://firebase.google.com/support/privacy">page de confidentialité de Firebase</a>. Les données peuvent aussi être communiquées si une loi ou une décision de justice l’exige.</p>
+
+<h2>Durée de conservation</h2>
+<ul>
+  <li>Les données de l’appareil restent jusqu’à ce que vous les effaciez ou désinstalliez l’appli.</li>
+  <li>Les totaux envoyés restent jusqu’à ce que vous touchiez « Effacer les données locales », qui demande leur suppression. Si le téléphone est hors ligne à ce moment-là, la suppression à distance peut échouer ; réessayez avec une connexion.</li>
+  <li>Désinstaller l’appli efface la copie locale, mais pas les totaux envoyés. Comme ils ne sont liés qu’à un identifiant anonyme, personne ne peut ensuite les relier à vous ; avant de désinstaller, utilisez « Effacer les données locales ».</li>
+  <li>Les suggestions sont conservées tant qu’elles servent à améliorer l’appli. Comme elles ne contiennent pas d’identifiant, il est impossible de retrouver la suggestion d’une personne précise.</li>
+</ul>
+
+<h2>Vos droits</h2>
+<p>Vous pouvez consulter, corriger et effacer vos données dans l’appli elle-même (Profil, Réglages et « Effacer les données locales »). Pour toute question ou demande liée à la confidentialité, y compris celles prévues par la LGPD brésilienne et le Règlement général sur la protection des données (RGPD), écrivez à damj.itwithai@gmail.com.</p>
+
+<h2>Sécurité</h2>
+<p>La base de données se trouve dans le répertoire privé de l’appli. Lors de l’effacement des relevés ou des mesures, l’appli utilise la suppression sécurisée de SQLite et remet à zéro les fichiers temporaires avant de les supprimer. Cela réduit l’exposition, mais aucun système n’est exempt de failles.</p>
+
+<h2>Andalume Plus</h2>
+<p>Pendant la phase de test, Andalume Plus est débloqué sans frais et aucune donnée de paiement n’est demandée. Avant le début de la facturation par Google Play, cette politique sera mise à jour.</p>
+
+<h2>Âge</h2>
+<p>L’appli est destinée aux personnes de 16 ans ou plus et ne s’adresse pas aux enfants.</p>
+
+<h2>Santé</h2>
+<p>Andalume n’est pas un dispositif médical et ne diagnostique, ne traite, ne guérit ni ne prévient aucune maladie. La distance et les calories sont des estimations. Consultez un professionnel de santé pour tout avis médical.</p>
+
+<h2>Crédits</h2>
+<p>Les voix du coach des entraînements en plein air ont été générées avec <a href="https://huggingface.co/hexgrad/Kokoro-82M">Kokoro-82M</a> (Apache 2.0). La voix masculine en français a été générée avec <a href="https://github.com/rhasspy/piper">Piper</a>, à partir du jeu de données <a href="https://www.openslr.org/94/">Multilingual LibriSpeech (MLS)</a>, de Pratap et al. (OpenSLR 94), sous licence <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Les phrases ont été synthétisées à partir de celui-ci ; aucune personne du jeu de données n’a enregistré ces phrases ni ne soutient l’app.</p>
+
+<h2>Modifications</h2>
+<p>Quand cette politique change, la date en haut change aussi, et les changements importants sont indiqués dans l’appli.</p>
+</main>
+</body>
+</html>
