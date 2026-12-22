@@ -11,7 +11,7 @@
 <main>
 <header>
   <h1>Andalume privacy policy</h1>
-  <p class="data">Effective November 28, 2026.</p>
+  <p class="data">Effective December 21, 2026.</p>
   <ul class="idiomas" aria-label="Languages">
     <li><a href="../pt/" lang="pt-BR">Português</a></li>
     <li><a href="../en/" aria-current="page" lang="en">English</a></li>
@@ -33,7 +33,7 @@
   <li>Almost everything stays on your phone only: step counter readings, measurements, name, photo, workouts and notifications.</li>
   <li>After you allow counting, the day's step total, your goal, the distance and calorie estimates and the water data are sent to Firebase, linked to an anonymous identifier for this installation, with no name or account.</li>
   <li>There are no ads. Data is not sold or used for advertising.</li>
-  <li>You can erase everything in Settings, under "Clear local data", which also requests removal of the totals that were sent.</li>
+  <li>You can erase everything in Privacy, under "Clear local data", which also requests removal of what was sent.</li>
 </ul>
 
 <h2>Data that stays on the device</h2>
@@ -44,7 +44,7 @@
   <li>the name you want to be called and, if you choose, a profile photo picked from your gallery with the system picker;</li>
   <li>completed workouts (plan, end time and time practiced);</li>
   <li>your Custom Workout questionnaire answers (age, experience, goals, place, equipment, days, minutes, preferences, limitations, current pain, free note and target), the plan built from them and the date it started;</li>
-  <li>bell notifications, goal, language, theme, notice and water settings, and Andalume Plus settings.</li>
+  <li>bell notifications, theme, notice settings, the sound chosen for water, Andalume Plus settings and the mark of having joined the closed test.</li>
 </ul>
 <p>Android automatic backup is turned off for the app's database.</p>
 
@@ -54,10 +54,11 @@
 <table>
   <thead><tr><th>Data</th><th>When</th><th>Why</th></tr></thead>
   <tbody>
-    <tr><td>The day's step total, goal, estimated distance and calories (when stride or weight are set), water interval, glasses of the day and daily target, with the date and time of the update</td><td>After you allow counting, whenever the day changes</td><td>Keep the day's total and send goal, milestone and water notices</td></tr>
-    <tr><td>Anonymous installation identifier (Firebase Authentication, anonymous sign-in)</td><td>The first time the app sends the day's totals (after you allow counting), the first-use steps (if "Help improve Andalume" is turned on) or a suggestion</td><td>Keep this installation's totals apart from others, with no name or account. It also links the first-use steps, if they are sent. The suggestion does not carry this identifier</td></tr>
+    <tr><td>The day's step total, goal, estimated distance and calories (when stride or weight are set), water interval, glasses of the day and daily target, with the date and time of the update</td><td>After you allow counting: when the app opens (the last few days too), at most every 15 minutes while it is open, when you reach your goal, when the day changes and when you leave</td><td>Keep the day's total and send goal, milestone and water notices</td></tr>
+    <tr><td>Anonymous installation identifier (Firebase Authentication, anonymous sign-in)</td><td>The first time the app sends the day's totals (after you allow counting), the first-use steps and the usage counts (if "Help improve Andalume" is turned on) or a suggestion</td><td>Keep this installation's totals apart from others, with no name or account. It also links the first-use steps and the usage counts, if they are sent. The suggestion does not carry this identifier</td></tr>
     <tr><td>Firebase Cloud Messaging token, the Firebase installation ID and the notice categories you turned on (general topics)</td><td>When the app opens (installation identifier and token) and when you turn on a category (topics)</td><td>Deliver notifications; topics carry no steps or personal data</td></tr>
     <tr><td>First-use steps (the name of each step, such as "first medal", and the day), only with "Help improve Andalume" turned on in Privacy, off by default</td><td>Once per step</td><td>Learn where getting started in the app can improve; turning it off deletes what was sent</td></tr>
+    <tr><td>Usage counts: how many times a day some features were used (such as opening the app, History or a workout), with the day, app version and app language, only with "Help improve Andalume" turned on. No time of day, steps, measurements, name or photo</td><td>When you leave the app, at most every 30 minutes</td><td>Learn what is used and what needs improving; turning it off deletes what was sent</td></tr>
     <tr><td>The text of a suggestion and the time it was sent</td><td>Only when you write one and tap "Send"</td><td>Improve the app; it carries no name, steps or installation identifier</td></tr>
   </tbody>
 </table>
@@ -81,13 +82,13 @@
 <h2>How long</h2>
 <ul>
   <li>Data on the device stays until you erase it or uninstall the app.</li>
-  <li>Totals that were sent stay until you tap "Clear local data", which requests their removal. If the phone is offline at that moment, remote removal may not happen; try again online.</li>
+  <li>Totals and usage counts that were sent stay until you tap "Clear local data", which requests their removal. If the phone is offline at that moment, the app keeps the request and tries again the next times it opens. If you uninstall before that, the copy that was sent may remain.</li>
   <li>Uninstalling the app deletes the local copy but not the totals that were sent. Because they are linked only to an anonymous identifier, nobody can link them to you afterwards; before uninstalling, use "Clear local data".</li>
   <li>Suggestions are kept while they are useful for improving the app. Because they carry no identifier, a specific person's suggestion cannot be found.</li>
 </ul>
 
 <h2>Your rights</h2>
-<p>You can see, correct and erase your data in the app itself (Profile, Settings and "Clear local data"). For questions or privacy requests, including those under Brazil's LGPD and the EU General Data Protection Regulation (GDPR), write to damj.itwithai@gmail.com.</p>
+<p>You can see, correct and erase your data in the app itself (Profile, Settings and Privacy, under "Clear local data"). For questions or privacy requests, including those under Brazil's LGPD and the EU General Data Protection Regulation (GDPR), write to damj.itwithai@gmail.com.</p>
 
 <h2>Security</h2>
 <p>The database lives in the app's private directory. When readings or measurements are erased, the app uses SQLite secure delete and zeroes temporary files before removing them. This reduces exposure, but no system is free of flaws.</p>
