@@ -11,7 +11,7 @@
 <main>
 <header>
   <h1>Política de privacidad de Andalume</h1>
-  <p class="data">Vigente desde el 28 de noviembre de 2026.</p>
+  <p class="data">Vigente desde el 21 de diciembre de 2026.</p>
   <ul class="idiomas" aria-label="Idiomas">
     <li><a href="../pt/" lang="pt-BR">Português</a></li>
     <li><a href="../en/" lang="en">English</a></li>
@@ -33,7 +33,7 @@
   <li>Casi todo se queda solo en tu móvil: las lecturas del contador de pasos, las medidas, el nombre, la foto, los entrenamientos y las notificaciones.</li>
   <li>Después de que permites el conteo, el total de pasos del día, la meta, las estimaciones de distancia y calorías y los datos del agua se envían a Firebase, ligados a un identificador anónimo de esta instalación, sin nombre ni cuenta.</li>
   <li>No hay anuncios. Los datos no se venden ni se usan para publicidad.</li>
-  <li>Puedes borrarlo todo en Ajustes, en "Borrar datos locales", que también pide eliminar los totales enviados.</li>
+  <li>Puedes borrarlo todo en Privacidad, en "Borrar datos locales", que también pide eliminar lo enviado.</li>
 </ul>
 
 <h2>Datos que se quedan en el dispositivo</h2>
@@ -44,7 +44,7 @@
   <li>el nombre con el que quieres que te llamen y, si lo eliges, la foto de perfil, tomada de la galería con el selector del sistema;</li>
   <li>los entrenamientos completados (plan, instante del final y tiempo practicado);</li>
   <li>las respuestas del cuestionario del Entrenamiento personalizado (edad, experiencia, objetivos, lugar, equipamiento, días, minutos, preferencias, limitaciones, dolor en el momento, nota libre y meta), el plan creado y la fecha en que empezó;</li>
-  <li>las notificaciones de la campana, la meta, el idioma, el tema, los ajustes de avisos y de agua y los ajustes de Andalume Plus.</li>
+  <li>las notificaciones de la campana, el tema, los ajustes de avisos, el sonido elegido para el agua, los ajustes de Andalume Plus y la marca de haber participado en la prueba cerrada.</li>
 </ul>
 <p>La copia de seguridad automática de Android está desactivada para la base de datos de la app.</p>
 
@@ -54,10 +54,11 @@
 <table>
   <thead><tr><th>Dato</th><th>Cuándo</th><th>Para qué</th></tr></thead>
   <tbody>
-    <tr><td>Total de pasos del día, meta, distancia y calorías estimadas (cuando hay zancada o peso), intervalo del agua, vasos del día y referencia del día, con la fecha y la hora de la actualización</td><td>Después de que permites el conteo, cada vez que cambia el día</td><td>Guardar el total del día y enviar los avisos de meta, hitos y agua</td></tr>
-    <tr><td>Identificador anónimo de la instalación (Firebase Authentication, acceso anónimo)</td><td>La primera vez que la app envía los totales del día (después de que permites el conteo), las etapas del primer uso (si "Ayudar a mejorar Andalume" está activado) o una sugerencia</td><td>Separar los totales de esta instalación de los de otras, sin nombre ni cuenta. También liga las etapas del primer uso, si se envían. La sugerencia no lleva este identificador</td></tr>
+    <tr><td>Total de pasos del día, meta, distancia y calorías estimadas (cuando hay zancada o peso), intervalo del agua, vasos del día y referencia del día, con la fecha y la hora de la actualización</td><td>Después de que permites el conteo: al abrir la app (también los últimos días), como máximo cada 15 minutos con ella abierta, al cumplir la meta, al cambiar el día y al salir</td><td>Guardar el total del día y enviar los avisos de meta, hitos y agua</td></tr>
+    <tr><td>Identificador anónimo de la instalación (Firebase Authentication, acceso anónimo)</td><td>La primera vez que la app envía los totales del día (después de que permites el conteo), las etapas del primer uso y los recuentos de uso (si "Ayudar a mejorar Andalume" está activado) o una sugerencia</td><td>Separar los totales de esta instalación de los de otras, sin nombre ni cuenta. También liga las etapas del primer uso y los recuentos de uso, si se envían. La sugerencia no lleva este identificador</td></tr>
     <tr><td>Token de avisos de Firebase Cloud Messaging, el ID de instalación de Firebase y las categorías de aviso activadas (temas generales)</td><td>Cuando la app se abre (identificador de instalación y token) y cuando activas una categoría (temas)</td><td>Entregar notificaciones; los temas no llevan pasos ni datos personales</td></tr>
     <tr><td>Etapas del primer uso (el nombre de cada etapa, como "primera medalla", y el día), solo con "Ayudar a mejorar Andalume" activado en Privacidad, desactivado por defecto</td><td>Una vez por etapa</td><td>Saber dónde puede mejorar el comienzo en la app; desactivarlo borra lo enviado</td></tr>
+    <tr><td>Recuentos de uso: cuántas veces al día se usaron algunas funciones (como abrir la app, el Historial o un entrenamiento), con el día, la versión y el idioma de la app, solo con "Ayudar a mejorar Andalume" activado. Sin hora, pasos, medidas, nombre ni foto</td><td>Al salir de la app, como máximo cada 30 minutos</td><td>Saber qué se usa y qué hay que mejorar; desactivarlo borra lo enviado</td></tr>
     <tr><td>Texto de una sugerencia y el instante del envío</td><td>Solo cuando escribes una y tocas "Enviar"</td><td>Mejorar la app; no lleva nombre, pasos ni el identificador de la instalación</td></tr>
   </tbody>
 </table>
@@ -81,13 +82,13 @@
 <h2>Durante cuánto tiempo</h2>
 <ul>
   <li>Los datos del dispositivo se quedan hasta que los borras o desinstalas la app.</li>
-  <li>Los totales enviados se quedan hasta que tocas "Borrar datos locales", que pide eliminarlos. Si el móvil no tiene red en ese momento, la eliminación remota puede no ocurrir; inténtalo de nuevo con red.</li>
+  <li>Los totales y los recuentos de uso enviados se quedan hasta que tocas "Borrar datos locales", que pide eliminarlos. Si el móvil no tiene red en ese momento, la app guarda la solicitud y lo intenta de nuevo las próximas veces que se abra. Si la desinstalas antes, la copia enviada puede quedarse.</li>
   <li>Desinstalar la app borra la copia local, pero no los totales enviados. Como solo están ligados a un identificador anónimo, nadie puede vincularlos contigo después; antes de desinstalar, usa "Borrar datos locales".</li>
   <li>Las sugerencias se guardan mientras sean útiles para mejorar la app. Como no llevan identificador, no es posible encontrar la sugerencia de una persona concreta.</li>
 </ul>
 
 <h2>Tus derechos</h2>
-<p>Puedes ver, corregir y borrar tus datos en la propia app (Perfil, Ajustes y "Borrar datos locales"). Para dudas o solicitudes de privacidad, incluidas las previstas en la LGPD de Brasil y en el Reglamento General de Protección de Datos (RGPD), escribe a damj.itwithai@gmail.com.</p>
+<p>Puedes ver, corregir y borrar tus datos en la propia app (Perfil, Ajustes y Privacidad, en "Borrar datos locales"). Para dudas o solicitudes de privacidad, incluidas las previstas en la LGPD de Brasil y en el Reglamento General de Protección de Datos (RGPD), escribe a damj.itwithai@gmail.com.</p>
 
 <h2>Seguridad</h2>
 <p>La base de datos está en el directorio privado de la app. Al borrar lecturas o medidas, la app usa el borrado seguro de SQLite y pone a cero los archivos temporales antes de eliminarlos. Esto reduce la exposición, pero ningún sistema está libre de fallos.</p>
