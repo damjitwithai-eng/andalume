@@ -11,7 +11,7 @@
 <main>
 <header>
   <h1>Andalume privacy policy</h1>
-  <p class="data">Effective December 22, 2026.</p>
+  <p class="data">Effective December 25, 2026.</p>
   <ul class="idiomas" aria-label="Languages">
     <li><a href="../pt/" lang="pt-BR">Português (Brasil)</a></li>
     <li><a href="../pt-PT/" lang="pt-PT">Português (Portugal)</a></li>
@@ -33,7 +33,7 @@
 <ul>
   <li>Almost everything stays on your phone only: step counter readings, measurements, name, photo, workouts and notifications.</li>
   <li>After you allow counting, the day's step total, your goal, the distance and calorie estimates and the water data are sent to Firebase, linked to an anonymous identifier for this installation, with no name or account.</li>
-  <li>There are no ads. Data is not sold or used for advertising.</li>
+  <li>This version has no ads and no billing. Once billing and ads are active, only people who do not subscribe to Andalume Plus see ads, from Google AdMob (see "Billing and ads"). Steps, measurements, name, photo and workouts are never sold or used for advertising.</li>
   <li>You can erase everything in Privacy, under "Clear local data", which also requests removal of what was sent.</li>
 </ul>
 
@@ -74,11 +74,13 @@
   <li><strong>Data transfer foreground service:</strong> finish downloading and extracting the Andalume Plus exercise video pack if you leave the app during the download. It only runs at that moment, shows the system notification and does not read steps or your data.</li>
   <li><strong>Start at boot:</strong> resume counting after the device restarts.</li>
   <li><strong>Internet:</strong> send the data described above and receive notices.</li>
+  <li><strong>Google Play billing:</strong> buy and manage the Andalume Plus subscription through Google Play, once billing is active.</li>
+  <li><strong>Advertising ID:</strong> used only by Google AdMob, once ads are active, for people who do not subscribe; personalization depends on your consent.</li>
 </ul>
 <p>The app does not ask for location, camera, contacts, microphone or storage access.</p>
 
 <h2>Sharing</h2>
-<p>Data is not sold or shared with third parties for advertising. Google processes the data sent to Firebase as the service provider; see the <a href="https://firebase.google.com/support/privacy">Firebase privacy page</a>. Data may also be disclosed if a law or court order requires it.</p>
+<p>Data is not sold. Google processes the data sent to Firebase as the service provider; see the <a href="https://firebase.google.com/support/privacy">Firebase privacy page</a>. Once billing and ads are active, RevenueCat and Google Play process purchases, and Google AdMob processes ads, as described in "Billing and ads". Data may also be disclosed if a law or court order requires it.</p>
 
 <h2>How long</h2>
 <ul>
@@ -94,8 +96,13 @@
 <h2>Security</h2>
 <p>The database lives in the app's private directory. When readings or measurements are erased, the app uses SQLite secure delete and zeroes temporary files before removing them. This reduces exposure, but no system is free of flaws.</p>
 
-<h2>Andalume Plus</h2>
-<p>During the testing phase, Andalume Plus is unlocked at no charge, and no payment details are requested. Before billing through Google Play starts, this policy will be updated.</p>
+<h2>Billing and ads</h2>
+<p>In this version, Andalume Plus is still unlocked at no charge, no payment details are requested and there are no ads: the services below ship with the app but are not started. Once billing and ads are active:</p>
+<ul>
+  <li><strong>Buying Plus (Google Play Billing and RevenueCat):</strong> the purchase is made through Google Play, which handles payment; the app never sees your card. RevenueCat, which confirms the subscription, receives an anonymous identifier it creates, different from the one sent to Firebase, and the purchase data (product, dates, status and store country). It does not receive your name, email, measurements or steps. See the <a href="https://www.revenuecat.com/privacy">RevenueCat privacy policy</a>.</li>
+  <li><strong>Ads (Google AdMob):</strong> only for people who do not subscribe to Plus, full screen and only when you close a completed free workout, at most once a day. AdMob receives the advertising ID, device and network data (model, system, language, IP address) and diagnostic and ad-interaction data. Steps, measurements, name, photo, workouts and the installation identifier never reach it.</li>
+  <li><strong>Consent:</strong> in the European Union, the United Kingdom and Switzerland, the app asks for your consent through Google's messaging platform before the first ad. If you do not consent, ads are not personalized. You can review your choice in Privacy, under "Ad privacy options". You can also reset or turn off the advertising ID in Android settings. See <a href="https://policies.google.com/technologies/partner-sites">how Google uses data from partner apps</a>.</li>
+</ul>
 
 <h2>Age</h2>
 <p>The app is made for people aged 16 or older and is not directed to children.</p>
